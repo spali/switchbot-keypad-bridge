@@ -292,8 +292,8 @@ async def to_code(config):
     # NimBLE C++ wrapper, pulled as ESP-IDF managed component (no Python deps).
     add_idf_component(
         name="esp-nimble-cpp",
-        repo="https://github.com/h2zero/esp-nimble-cpp.git",
-        ref="2.5.0",
+        repo="https://github.com/spali/esp-nimble-cpp.git",
+        ref="fix/cstdint-includes",
     )
 
     # Switch the BT stack from Bluedroid to NimBLE.
